@@ -1,0 +1,5 @@
+Create a dictionary where the keys are student names and the values are their grades. Then calculate the average of all the grades.
+student_list= {"tina": 18, "sepideh": 15, "mahkameh": 20}
+total= sum(student_list.values())
+average= total/ len(student_list)
+print(average)
